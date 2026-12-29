@@ -1,1 +1,1 @@
-DONE C:\town-story-engine-main\bounce\clips\mom_dreaming\out.mp4
+DONE masterplan C:\town-story-engine-main\bounce\core\town_map.json
