@@ -1,4 +1,1 @@
-DONE L2 The Boy the Stone Called Zero, S8 Nobody Is Sad, Vol. 1 compilation (all wait for review, nothing published)
-L2: C:\town-story-engine-main\bounce\clips\long_02_zero\out_upload.mp4
-S8: C:\town-story-engine-main\bounce\clips\short_08_sad\out_upload.mp4
-Vol. 1: C:\town-story-engine-main\bounce\clips\vol_01_first_six_rules\out_upload.mp4
+DONE C:\town-story-engine-main\bounce\clips\short_09_no_animal\short_09_no_animal_part1.mp4 to part5.mp4
