@@ -1,3 +1,3 @@
-DONE S5 The Rating
-YouTube: C:\town-story-engine-main\bounce\clips\short_05_rating\out.mp4
-Social: C:\town-story-engine-main\bounce\clips\short_05_rating\out_social.mp4
+DONE S6 The String With No End
+Upload (all platforms): C:\town-story-engine-main\bounce\clips\short_06_string\out_upload.mp4
+Clean copy, no music: C:\town-story-engine-main\bounce\clips\short_06_string\out_social.mp4
