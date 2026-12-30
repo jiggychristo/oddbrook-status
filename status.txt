@@ -1,3 +1,3 @@
-DONE S7 Shadows Age Instead of You
+DONE S7 Shadows Age Instead of You (fixed version, ready to post)
 Upload (all platforms): C:\town-story-engine-main\bounce\clips\short_07_shadows\out_upload.mp4
 Clean copy, no music: C:\town-story-engine-main\bounce\clips\short_07_shadows\out_social.mp4
